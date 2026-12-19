@@ -1,0 +1,13 @@
+name: GnomeTemps
+slug: gnometemps
+version: 1.0.0
+type: extension
+price: 1.99
+currency: CAD
+category: GNOME Extensions
+tags: gnome
+github_url: https://github.com/DonBatman/GnomeTemps
+website_url: https://myappsbydon.com
+short_description: Shows the CPU temperature in the top bar
+description: Shows the CPU temperature in the top bar. You can decide on what temp is critical
+changelog: None
